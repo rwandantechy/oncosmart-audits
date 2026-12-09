@@ -1,0 +1,10 @@
+identity,current,prototype_decision,prototype_ingredients
+MabThera,,include,rituximab
+Jakavi,,include,ruxolitinib
+Mito-Medac,,include,mitomycin
+Teysuno,,include,tegafur;gimeracil;oteracil
+Phesgo,pertuzumab;trastuzumab,include,pertuzumab;trastuzumab
+Pertuzumab and Trastuzumab,pertuzumab,include,pertuzumab;trastuzumab
+Rituxan Hycela,hyaluronidase human;rituximab,include,hyaluronidase human;rituximab
+Propranolol,propranolol,exclude,
+5-FU,fluorouracil,review,

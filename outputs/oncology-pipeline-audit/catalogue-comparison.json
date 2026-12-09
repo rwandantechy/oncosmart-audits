@@ -1,0 +1,72 @@
+{
+  "catalogue_entries": 409,
+  "catalogue_sha256": "db279432674a5894734d429afe9c49871f3008441bd988e63502d468a8fb2364",
+  "catalogues_identical": true,
+  "unique_record_ids": 409,
+  "duplicate_record_ids": [],
+  "declared_label_occurrences": 786,
+  "duplicate_normalized_label_occurrences": 1,
+  "skipped_all_caps_or_regimen_label_occurrences": 55,
+  "distinct_parenthetical_brand_keys": 368,
+  "matcher_alias_keys": 873,
+  "matcher_unique_ingredient_keys": 349,
+  "legacy_tokens": 741,
+  "multi_ingredient_tuples": 15,
+  "alias_multiple_declared_ingredient_signatures": {},
+  "keys_with_multiple_source_records": {
+    "5-fu": [
+      "fluorouracil",
+      "fluorouracil-topical"
+    ]
+  },
+  "short_aliases_in_matcher": [
+    "5-fu",
+    "ifex",
+    "il-2"
+  ],
+  "seer_drug_rows": 1808,
+  "seer_regimen_rows": 458,
+  "seer_regimens_without_drug_names": 0,
+  "seer_categories": {
+    "Chemotherapy": 688,
+    "Biologic therapy (BRM, immunotherapy)": 401,
+    "Ancillary Agent": 269,
+    "Hormones and hormonal mechanisms": 206,
+    "AIDS drug": 132,
+    "Radiation": 33,
+    "Other therapy": 24,
+    "Differentiation inducing agent": 16,
+    "Ancillary Agent;AIDS drug": 14,
+    "Ancillary Agent;Hormones and hormonal mechanisms": 8,
+    "Ancillary Agent;Biologic therapy (BRM, immunotherapy)": 4,
+    "AIDS drug;Ancillary Agent": 3,
+    "Ancillary Agent;Chemotherapy": 2,
+    "Biologic therapy (BRM, immunotherapy);AIDS drug": 2,
+    "Differentiation inducing agent;Differentiation": 1,
+    "Hormones and hormonal mechanisms;AIDS drug": 1,
+    "Ancillary Agent;AIDS drug;Other therapy": 1,
+    "Chemotherapy;Differentiation": 1,
+    "Ancillary Agent;Radiation": 1,
+    "Chemotherapy;AIDS drug": 1
+  },
+  "seer_coding_flags": {
+    "NO": 1307,
+    "YES": 430,
+    "SEE_REMARKS": 71
+  },
+  "seer_alias_keys_with_multiple_record_names": 223,
+  "seer_outer_candidate_rows": 960,
+  "seer_outer_candidates_with_current_alias": 16,
+  "atc_l01_l02_codes": 393,
+  "atc_l01_l02_distinct_normalized_names": 393,
+  "atc_unmatched_codes": 146,
+  "nci_downloaded_type_pages": 41,
+  "nci_cancer_type_distinct_label_url_pairs": 766,
+  "nci_cancer_type_distinct_url_slugs": 373,
+  "nci_cancer_type_slugs_not_in_local": [
+    "retifan"
+  ],
+  "nci_current_az_distinct_label_url_pairs": 787,
+  "nci_current_az_distinct_url_slugs": 409,
+  "nci_current_az_slugs_not_in_local": []
+}

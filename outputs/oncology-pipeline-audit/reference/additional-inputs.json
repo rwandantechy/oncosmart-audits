@@ -1,0 +1,17 @@
+{
+  "seer-index.html": "https://seer.cancer.gov/seertools/seerrx/",
+  "seer-drugs.download": "https://seer.cancer.gov/seertools/seerrx/download-rx/?type=drug",
+  "seer-regimens.download": "https://seer.cancer.gov/seertools/seerrx/download-rx/?type=regimen",
+  "nci-by-cancer.html": "https://www.cancer.gov/about-cancer/treatment/drugs/cancer-type",
+  "nci-drugs.html": "https://www.cancer.gov/about-cancer/treatment/drugs",
+  "atc-l.html": "https://atcddd.fhi.no/atc_ddd_index/?code=L&showdescription=no",
+  "atc-l01.html": "https://atcddd.fhi.no/atc_ddd_index/?code=L01&showdescription=no",
+  "atc-l02.html": "https://atcddd.fhi.no/atc_ddd_index/?code=L02&showdescription=no",
+  "fda-100168.json": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A100168&limit=1000",
+  "fda-holdout.json": "https://api.fda.gov/drug/enforcement.json?search=report_date%3A%5B20261001%20TO%2020261111%5D%20AND%20product_type%3ADrugs&limit=1000",
+  "ghana-alert.json": "https://fdaghana.gov.gh/wp-json/wp/v2/media?search=alert&mime_type=application%2Fpdf&per_page=100&_fields=date_gmt,title,source_url",
+  "ghana-herceptin.pdf": "https://fdaghana.gov.gh/wp-content/uploads/2025/06/Herceptin-alert_Q2.pdf",
+  "ghana-phesgo.pdf": "https://fdaghana.gov.gh/wp-content/uploads/2026/03/ROCHE-PHESGOINJECTION-ALERT.pdf",
+  "nafdac-mabthera.html": "https://nafdac.gov.ng/public-alert-no-016-2026-alert-on-confirmed-counterfeit-of-mabthera-500mg-50ml-in-nigeria/",
+  "nafdac-mixed.html": "https://nafdac.gov.ng/public-alert-no-015-2026-alert-on-confirmed-counterfeit-of-avastin-400mg-16ml-and-tecentriq-1200mg-20ml-in-nigeria/"
+}

@@ -1,0 +1,13 @@
+source_key,affected_product,manual_scope,manual_basis,event,current_decision,current_label,proposed_decision,proposed_ingredients,corroborated_key,reference_candidate_decision
+D-0076-2027,Abirtega,include,Enforcement record names abiraterone acetate. Approved abiraterone is a direct prostate cancer treatment.,100046,include,Abiraterone,review,,abiraterone acetate,include
+D-0074-2027,Abiraterone acetate,include,Enforcement record identifies established prostate cancer treatment.,100128,include,Abiraterone,review,,abiraterone acetate,include
+D-0875-2026,Zoladex,include,Affected goserelin implant has established direct hormonal cancer indications as well as other uses.,99795,include,Zoladex,review,,zoladex,include
+D-0033-2027,Tretinoin cream,exclude,Affected topical acne formulation differs from oral systemic tretinoin used for APL.,99977,exclude,,review,,,review
+D-0034-2027,Tretinoin cream,exclude,Separate product row in same event; same formulation distinction.,99977,exclude,,review,,,review
+D-0035-2027,Tretinoin cream,exclude,Separate product row in same event; same formulation distinction.,99977,exclude,,review,,,review
+D-0873-2026,Estradiol gel,exclude,Transdermal estradiol gel is menopausal hormone-replacement formulation.,99742,exclude,,review,,,review
+D-0082-2027,Argatroban,exclude,Official record identifies an anticoagulant injection.,100072,exclude,,review,,,review
+D-0075-2027,Metoclopramide,exclude,Antiemetic or gastrointestinal use; no direct anticancer indication.,100075,exclude,,review,,,review
+D-0016-2027,Imaavy,exclude,Nipocalimab product authorised for generalised myasthenia gravis.,99972,exclude,,review,,,review
+D-0006-2027,Sterile lubricant dry eye relief eye drops,exclude,An eye lubricant rather than an oncology product.,99880,exclude,,review,,,review
+D-0052-2027,Levoxyl,review,Thyroid replacement or TSH suppression depends on formulation indication and agreed scope. Pending specialist policy.,99963,exclude,,review,,,review

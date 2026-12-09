@@ -1,0 +1,135 @@
+{
+  "MHRA_UK": {
+    "result": "ok",
+    "drafts": 2,
+    "labels": {
+      "Bexarotene": 1,
+      "Denosumab": 1
+    },
+    "distinct_ids": 2
+  },
+  "WHO": {
+    "result": "ok",
+    "drafts": 8,
+    "labels": {
+      "Darzalex": 1,
+      "Ruxolitinib": 1,
+      "Ibrance": 1,
+      "Imfinzi": 2,
+      "Defitelio": 2,
+      "Defibrotide": 1
+    },
+    "distinct_ids": 8
+  },
+  "EMA_EU": {
+    "result": "ok",
+    "drafts": 31,
+    "labels": {
+      "Caelyx pegylated liposomal": 1,
+      "Savene": 1,
+      "Avtozma": 1,
+      "Libtayo": 1,
+      "Lenalidomide Mylan": 1,
+      "Opzelura": 1,
+      "Kisqali": 1,
+      "5 fluorouracil": 1,
+      "Abecma / Breyanzi / Carvykti / Kymriah / Tecartus / Yescarta": 1,
+      "RoActemra / Hemlibra / Herceptin / Kadcyla / MabThera / Phesgo / Tecentriq": 1,
+      "Gavreto": 1,
+      "Caprelsa": 1,
+      "Xalkori": 1,
+      "Neofordex": 1,
+      "Fasturtec": 1,
+      "Pazenir": 1,
+      "Imbruvica": 1,
+      "Rubraca": 2,
+      "Imlygic": 1,
+      "Defitelio": 1,
+      "Mavenclad": 1,
+      "RoActemra": 1,
+      "Venclyxto": 1,
+      "Tecentriq": 1,
+      "Gliolan": 1,
+      "Cabazitaxel Accord": 1,
+      "Leuprorelin": 1,
+      "Xeloda / Capecitabine Accord / Capecitabine Medac / Capecitabine Teva / Ecansya (previously Capecitabine Krka) / Teysuno": 1,
+      "Tepadina": 1,
+      "Polivy": 1
+    },
+    "distinct_ids": 31
+  },
+  "FDA_GH": {
+    "result": "ok",
+    "drafts": 3,
+    "labels": {
+      "Phesgo": 1,
+      "Herceptin": 1,
+      "Ibrance": 1
+    },
+    "distinct_ids": 3
+  },
+  "HEALTH_CANADA": {
+    "result": "ok",
+    "drafts": 45,
+    "labels": {
+      "Cyclophosphamide": 1,
+      "Sarclisa": 1,
+      "Temozolomide": 1,
+      "Methotrexate": 2,
+      "Ifosfamide": 1,
+      "Busulfan": 2,
+      "Alectinib": 1,
+      "Yescarta": 1,
+      "Itovebi": 1,
+      "Fludarabine": 1,
+      "Doxorubicin": 1,
+      "Ondansetron": 2,
+      "Kimmtrak": 1,
+      "Sylvant": 1,
+      "Neupogen": 1,
+      "Besremi": 1,
+      "Bleomycin": 1,
+      "Votrient": 1,
+      "Vitrakvi": 1,
+      "Eligard": 1,
+      "Idhifa": 1,
+      "Pazopanib": 1,
+      "Istodax": 1,
+      "Zejula": 1,
+      "Bendamustine": 1,
+      "Inrebic": 2,
+      "Imbruvica": 1,
+      "Zoledronic acid": 4,
+      "Leucovorin": 1,
+      "Propranolol": 2,
+      "Dasatinib": 1,
+      "Dexrazoxane": 1,
+      "Aldara": 1,
+      "Herceptin": 1,
+      "Alemtuzumab": 1,
+      "Tepadina": 1,
+      "Docetaxel": 1
+    },
+    "distinct_ids": 45
+  },
+  "FDA_US": {
+    "result": "ok",
+    "drafts": 6,
+    "labels": {
+      "Abiraterone": 2,
+      "Zoladex": 1,
+      "Dexamethasone": 1,
+      "Dasatinib": 1,
+      "Propranolol": 1
+    },
+    "distinct_ids": 6
+  },
+  "limitations": {
+    "FDA_US": "200 rows across two captured report-date windows",
+    "MHRA_UK": "first 50 rows only, pagination link stripped in fixture",
+    "FDA_GH": "one response page per query; no HTTP pagination headers replayed",
+    "WHO": "single full listing, cutoff 2020 based on displayed dates",
+    "HEALTH_CANADA": "captured full feed, cutoff 2020 based on Last updated",
+    "NAFDAC_NG": "see verified sample: live listing unavailable to downloader; two detail pages replayed"
+  }
+}
