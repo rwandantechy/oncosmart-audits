@@ -1,0 +1,61 @@
+[
+  {
+    "source": "FDA_US",
+    "drafts": 77,
+    "with_evidence": 77,
+    "with_batches": 77,
+    "decisions": {
+      "conditional": 68,
+      "excluded": 8,
+      "eligible": 1
+    }
+  },
+  {
+    "source": "HEALTH_CANADA",
+    "drafts": 16,
+    "with_evidence": 16,
+    "with_batches": 0,
+    "decisions": {
+      "conditional": 16
+    }
+  },
+  {
+    "source": "FDA_GH",
+    "drafts": 0,
+    "with_evidence": 0,
+    "with_batches": 0,
+    "decisions": {}
+  },
+  {
+    "source": "NAFDAC_NG",
+    "drafts": 0,
+    "with_evidence": 0,
+    "with_batches": 0,
+    "decisions": {}
+  },
+  {
+    "source": "MHRA_UK",
+    "drafts": 7,
+    "with_evidence": 1,
+    "with_batches": 0,
+    "decisions": {
+      "conditional": 7
+    }
+  },
+  {
+    "source": "EMA_EU",
+    "drafts": 1,
+    "with_evidence": 1,
+    "with_batches": 0,
+    "decisions": {
+      "eligible": 1
+    }
+  },
+  {
+    "source": "WHO",
+    "drafts": 0,
+    "with_evidence": 0,
+    "with_batches": 0,
+    "decisions": {}
+  }
+]

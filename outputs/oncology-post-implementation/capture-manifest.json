@@ -1,0 +1,343 @@
+{
+  "ema-feed.json": {
+    "source_url": "https://www.ema.europa.eu/en/documents/report/dhpc-output-json-report_en.json",
+    "sha256": "2a051b82a926fd2d467919be8f90cc97d8c432d53e2601caacc50c772cb1e201"
+  },
+  "fda-2025-01.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=report_date%3A%5B20250101+TO+20250131%5D&limit=1000",
+    "sha256": "ba2ff0d872f883c1e679af10ebc8d33c8fb7e8f2a30145e20754e8da407d46ab"
+  },
+  "fda-2025-02.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=report_date%3A%5B20250201+TO+20250228%5D&limit=1000",
+    "sha256": "ad040c8374ea8fa8a368a08495109f222161e5e1a8446a14c8d2dc31863e6d17"
+  },
+  "fda-2025-03.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=report_date%3A%5B20250301+TO+20250331%5D&limit=1000",
+    "sha256": "0a63b08ed6f11fa042fec290cdca9a9536bde9da2a600f2d81dc7d5fdf9a887e"
+  },
+  "history-02c3aeca96fc900d79ccab854fe240e191d92269222c99622c3dc53f1d830619.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/distribution-nuvaxovid-english-only-vial-and-carton-labels",
+    "sha256": "6a37eb448905e377ee5e1325f0044e2f4647e128f37026d0595c9426f964d95f"
+  },
+  "history-06909e79e5c40421216b85e94bf83fc002a8c3770206ac069f5045ea907b445e.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/importation-chinese-authorized-ifosfamide-injection-due-current-shortage-canadian",
+    "sha256": "34b890c2fdcc5b9085e7afae35ca4acd1f2916590a7781f926aa2e2df3145ff8"
+  },
+  "history-07f424f2337c30282163485567893537090cefd9fa841f2646d7953ba4efc79c.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/zejula-niraparib-update-maintenance-treatment-recurrent-ovarian-fallopian-tube-or",
+    "sha256": "6780fa9ea895d21e89d1b146d80a38cd777876478820682575f9bc7a3a087b25"
+  },
+  "history-08ff9d67e6e60de2aaa9de551cdcb757a4fda67f400a46f0768d0943074d00ed.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/vitrakvi-presence-contamination-affected-lot",
+    "sha256": "204d587e215e61c60fce5fd26afd492e18be2942a80066ae1789dcd756a65760"
+  },
+  "history-0a5f02fa102b87e34498865b9fb943be3d8b689f8af79de39775696d0f0aad23.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/janus-kinase-inhibitors-and-risk-major-adverse-cardiovascular-events-thrombosis",
+    "sha256": "4ba55881e34ec1a27179bdfab9f9f13a1057bd64f413f6b54c1b148f3a883707"
+  },
+  "history-10aae4461a4b8a0cc06f0f21f4e567f14950a6be4117409ac82cd62102bc6dc0.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/idhifa-enasidenib-mesylate-market-withdrawal-and-continued-access",
+    "sha256": "c909d13e905634a293b495b4343e209bb7f5ba8fc204fcd5a051f0de11ab3c21"
+  },
+  "history-1ecd87951d18223e445fbb8f3bef0cc73e49326853185642c7b1f61b1b69d7f6.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-017-2026-alert-on-confirmed-counterfeit-of-herceptin-600-mg-in-nigeria/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-24a9d5fe10d921e45b5f737f3d073af0b613418dd68603db2b7f3ea8341e71b0.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-014-2026-alert-on-confirmed-counterfeits-phesgo-600mg-with-batch-numbers-b2346b16-and-c3809c5/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-3583c16efd4403de5fb0ea52fb0664019bac92f289846b39dc72fbee852980ee.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/povidone-iodine-prep-pad2021-07-23",
+    "sha256": "4a946da09dfcce76f68b4394873e8c8d298cea2953848ed82f674f23faac6c48"
+  },
+  "history-3705541b3e8917b59638536d7c024e60278a6c542b7a4f51bb786cad7ba97692.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-22-2025-counterfeit-herceptin-600mg-5ml-in-vial-trastuzumab-solution-for-injection-found-in-ghana/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-37779bbdfc76191821e575384279714a006e725f92430770632bf5b951acf2c7.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/mabcampath-alemtuzumab-risk-haemophagocytic-lymphohistiocytosis-stroke-including",
+    "sha256": "dded11adc25a3a9847a73fcff337b3c6083593bba6e0ba3f44050a812dcef813"
+  },
+  "history-37cfdcd7dfbdf2e364cd1ae24f160765738e5a06b0fb73e76d18eaa01656ea68.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-011-2023-alert-on-confirmed-counterfeit-herceptin-600mg-5ml-injection/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-3dc350070cce30552e60be49140045be46baaaa8fe85ab77a266aa74d56e96d9.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/kimmtrak-solution-out-specification-vitro-potency-assay",
+    "sha256": "367d5629499905d5425e6483cc58fa0a60f1be02d63bc448ca08032dc68e3f66"
+  },
+  "history-422eeac61803b11f7009bcceaae50fab5bf6da201fbefaa0546133fea7027677.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/hoffman-roche-herceptin-product-recall-2020-06-27",
+    "sha256": "8d9929857f13166c7fe180f4ef1d1c2169987899d178600a8c30893349029db6"
+  },
+  "history-4b229f2bcc43c733198086072c5c88f5a0dab6aebb9521fceeca8e86d57caaf7.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-029-2024-alert-on-confirmed-counterfeit-of-tecentriq-injection-in-nigeria/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-4c2c8f5ded74a47e1180d5e05842a1f8d3cbd94e64480ebac155e817bf2fc49c.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/istodax-romidepsin-restricted-access-program",
+    "sha256": "7f7fc8c7ff5c0e8f489f7fad0c247b417a0624892615e09745be9821fd369964"
+  },
+  "history-56614d1a94562a2f3c593feb4f65d6bdf805b7b7bc765c435deed168ad454b62.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-028-2024-alert-on-confirmed-counterfeits-of-perjeta-in-nigeria/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-5f1f253ed0c3c20fc6046d47f69778cdbc46951c932902b0e027b232459ec07a.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/tepadina-2020-05-08",
+    "sha256": "65e2724ee6cbc3af9c2ea6a40defba0fb9458d443d3d436e235849206921bfa6"
+  },
+  "history-6101f8defe8e0bfe7459c84d5ad72d1e966144085f11c9ddc517a5968f15d957.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/imbruvica-ibrutinib-risk-serious-and-fatal-cardiac-arrhythmias-or-cardiac-failure",
+    "sha256": "ac866159c08a088448661544392de5072ae47ddd69d2ff68f0f184e3c61157eb"
+  },
+  "history-6b25107e34b2bf52075073b249cf09897b997be254e94aab809e85217d6291b5.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/importation-us-labelled-dexrazoxane-injection-distributed-mylan-pharmaceuticals-ulc",
+    "sha256": "b6e1fed632e2d2d26d0b4d31f1637c1338e78a1b582e7beceafb002707c546a4"
+  },
+  "history-6de374fdcaf7ee1463c4da4ab997549652db92c56130af26f35b3e775fcb9de7.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-051-2024-alert-on-confirmed-counterfeit-phesgo-600mg600mg-10ml-with-batch-number-c5290s20-stated-to-be-manufactured-by-roche-spa/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-6e180bb2275bc57f3ed0c7364afbe9e557efcd8233ec0d4ac840aa7b94babc0b.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/importation-us-authorized-besremi-ropeginterferon-alfa-2b-njft-injection-due-current",
+    "sha256": "9c645f64e29d447644e0373a760dc7e44a223a1f164a927f0912e4a55dade942"
+  },
+  "history-6ee715d75a347ea0cf16d8d1209eaff92c38923697ce618f634db3554922dc45.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/sylvant-400mg-affected-lot-labelled-incorrect-expiry-date-found-vial-and-carton",
+    "sha256": "5ec20131fb5e8e8d9204b831ee28cfecc2949e3f961ddceef935f8dc0971ca90"
+  },
+  "history-77441d24a8fdeef19a14ecec6397d4f1dcfeec19e77d8fac88c364a1b06bf1fb.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/medline-alcohol-prep-pad-70-isopropyl-alcohol-no-market-authorization",
+    "sha256": "b53491f51f85a1e65aa8a6312ca51ed7c43941367acc65340f61d2944c73e5a0"
+  },
+  "history-7bb90d0fe08e14b44df9ebb1d927b52a1580a10fa61c53e0d2f5d5871a79ce02.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/neupogen-vials-out-specification-stability",
+    "sha256": "da2af3338173aae0c5f0c2d7678f700fa5c2aedf485d7da192103ed02e56258e"
+  },
+  "history-7be44f8c5952627357fd6cce859e2f85ac9db1c1f1854e597831354c77cc45ec.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/importation-us-authorized-fludarabine-phosphate-injection-usp-due-current-shortage",
+    "sha256": "4f0592bf4f170b1d5a50ece06d84e58903eccc77559bd504e24bf64605c13db9"
+  },
+  "history-7ee1cdc332a847455f6b7fbb1e8e084db885269665dd0a5e47d8e4ce35ba0131.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-methotrexate-10-mg-tablets-affected-lots-may-contain-oversized-tablets",
+    "sha256": "520f398d48f452941ba340b5eab8033a64a0e0d0840a03cabfeddbe214307c63"
+  },
+  "history-7fc53188949bf4ef43165f901afecb28fb01a2ed839fe3df9cd825340342590b.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/inderal-nitrosamine-impurity",
+    "sha256": "d1bf4da0d08b1e8b8dc4a8a259bbb1b9986a30502bf6018844ce65a5c8b38f4e"
+  },
+  "history-804a6850009092f7ba9fbce325940fb900fa089f9223abf512c572c87796ac87.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/aldara-p-2020-07-13",
+    "sha256": "7a684ec99e70401bbf5cccdf335d8a64db4b17579e2582a1476fc92fa1e12500"
+  },
+  "history-88e3d57b412901e44dde72d38e52bea171ea5d03e72c151926f5038ee0b3118e.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/importation-us-authorized-methotrexate-injection-usp-due-current-shortage-canadian",
+    "sha256": "db40d5eaeb07420d771299c1db461f0d7326f823c3bd24ef7c68b6e69b8f8aca"
+  },
+  "history-936c386b86742158810c299e9911c90da6fa2d0b2834a0e5a48d7efbf37f702c.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/limited-number-sarclisa-single-use-vials-may-have-been-frozen-during-shipment",
+    "sha256": "e8e38ea62cde913949423684382198237a67160feefeeb1e093adc27194c9e24"
+  },
+  "history-9a93cc12ecae930d0a5a24d20e79c415eeab701246952821ca7f658f3decbf18.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-025-2024-alert-on-the-sale-of-counterfeit-phesgo-600mg-10ml-injection-in-nigeria/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-9b969616fb88d20ed5f15ddeadebdbbbd3370464e956965227100073a31662a7.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/itovebi-inavolisib-and-risk-life-threatening-ketoacidosis",
+    "sha256": "c7ba4c0dfcc692a92210db6e504d72d7b29d45220b95a00db82db40aebdbd42c"
+  },
+  "history-a209dd37fb183372fbf562850e36afe5684a938aebfb2d755eca2e395781e347.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-temozolomide-out-specification-assay",
+    "sha256": "a4619958d2b996d5eb4cc96e675917934555d16944e2185143fb33a9edc1996b"
+  },
+  "history-a2ae00c7c77807e7eaa40d001c29a937c415b7eddfdb7ab8360750aad7835017.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/sklar-alcohol-prep-pad-2021-06-07",
+    "sha256": "e8b1ed8ffdadfd8da6c04021d01567b793d42e8aed4562f46b1d7bc452345f48"
+  },
+  "history-a36b2f34c0db0aa860d9942547f88eab56c8d7d3715ea53d480dc266a17fc8f0.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/alecensaro-alectinib-and-risk-severe-hypertriglyceridemia",
+    "sha256": "6a69eb8ddcc3188d029762798249b23a1f4859d8fb8bfb404a819ef5b7e6ecac"
+  },
+  "history-a433e3478977939605d59184444f97765419da0904ed21527cf4766e04ad187f.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/important-safety-information-yescarta-axicabtagene-ciloleucel-and-risk-cerebral-edema",
+    "sha256": "639b922164658d42396291bad47205021dac8b8f352a53604ae76ed5db48b337"
+  },
+  "history-aa8c3df4debf87e93486e950527e4e0d5c9e1a9dff5853c06b828ff5486d5cc9.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/votrient-dissolution-out-specification-affected-lot",
+    "sha256": "bd25f9959e88e9df2bde4680d6edebca28ad7b3ed811f87034c7c3d4e1d2712f"
+  },
+  "history-b7001199cd2e68facbb5f46300335b132a0277c80f3b4e2e1b155927ac053203.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/canadian-labelling-all-jak-inhibitors-include-risks-serious-heart-related-problems",
+    "sha256": "8e66e099e02271f799f5923685f2fcd9bc11163a95d44e15acc01a653f759f44"
+  },
+  "history-bb0f305d2fd27f3a0adbc8b5db4eee6d1475e7e7a166f0ae3bdd8316a9b6f94b.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-052-2024-alert-of-confirmed-cases-of-two-counterfeit-batches-of-avastin-400mg-16ml-manufactured-by-roche-diagnostics-public-gmbh-mannheim-germany/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-be02fb88d8ef6327867dd00534b46258c58760f0379b3e361c2aeaf8f8a37dcd.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/pfizer-recalls-inderal-propranolol-hydrochloride-capsules-due-nitrosamine-impurity",
+    "sha256": "bc7a12604be7fee2d31197c53157d310f3d34efefb3d278bf3bdd466605b55d0"
+  },
+  "history-c1aad53f3f241326c0623a751f3023853aa90ffe5d965d9ea4f634d5586b4857.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/bleomycin-injection-usp-glass-particulate",
+    "sha256": "b5e15cd832dc6d0ac8ed59b8517e3fee7c15ae64982f4b1358f9f241de461c14"
+  },
+  "history-c8b913f9faa9a93b5b4b2baae8ee4a1a4f6713bf6d3b49fa2cb560d9887188d4.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/eligard-75mg-may-not-be-filled-correct-amount-leuprolide-acetate",
+    "sha256": "8237e05ff087e079c2979ca01adb290842549cd340e13e5f9df287c55d87f12e"
+  },
+  "history-ce76154aca8a9542f009f349cb506ddca227f34a314fd93715022249dd55db20.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/cyclophosphamide-injection-usp-presence-particulate-matter",
+    "sha256": "936c17a4aa7d7dff56c2c963755b94d264c6bc561ca14bd58a89feff4ad6a1fc"
+  },
+  "history-d5a1cf5880a5dae240f6fb0aaf1f5af29ab7730db5e777e5c5b8bd877911f807.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/leucovorin-calcium-injection-out-specification",
+    "sha256": "68a0f93284ebde3ccdbfe4ffeb54a27c2369489cab227f0c9a0ae6b9897cf4b7"
+  },
+  "history-d8ae1cddc2fbef387e04977ccab0ba36e9d367a6c899eb30675b271ad2c9ea13.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/docetaxel-injection-2020-01-06",
+    "sha256": "31f632a5e2b3e3aed76730ba8aaf85e6dd09d73710ad14b24e321f8b33107ddb"
+  },
+  "history-d8f747480ccb1c6840d3864cd94c8a3e04eacb4f125d36421a3a285b21b3dddb.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-015-2026-alert-on-confirmed-counterfeit-of-avastin-400mg-16ml-and-tecentriq-1200mg-20ml-in-nigeria/",
+    "sha256": "e845b55635120e786775604cd45f4fb31e5ca13f4e7d3588f8a558293418b94d",
+    "origin": "Original audit archived official HTML at reference/nafdac-mixed.html. Live fetch returned HTTP 406."
+  },
+  "history-dea11c79229229880a9cbb9dafb8899fc639c67067eb86e97cb9d81aa3bc78f0.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-030-2024-alert-on-confirmed-counterfeit-of-avastin-in-nigeria/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-e4825066a94d46f36bf9cba4fedb7dfda05d34b023793c89da2c1e61ea653a17.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-031-2025-alert-on-the-presence-of-an-unauthorized-unregistered-darzalex-daratumumab-1800mg-15ml-vial-sc-injection-in-nigeria/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-eab4ec4727766f94888ca91b67ec542f7343a2ae75ce934d52d1239bb6ec4e65.html": {
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/talc-health-risks-associated-inhalation-and-exposure-female-genital-area",
+    "sha256": "33934f8856b699cf08209dea3615bd43702992107b635658cca28579f7df83ed"
+  },
+  "history-fd9c0198f00d25edfc807085fba29f250421a410df7c1fe20bdd95b1f332fffe.html": {
+    "source_url": "https://nafdac.gov.ng/public-alert-no-027-2024-alert-on-confirmed-counterfeit-of-herceptin-in-nigeria/",
+    "sha256": null,
+    "origin": "Unavailable on capture. HTTP 406."
+  },
+  "history-fda-0.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A%28100046+OR+100128+OR+100168+OR+84898+OR+84978+OR+85054+OR+85341+OR+85404+OR+85831+OR+85992+OR+86079+OR+86130%29&limit=1000",
+    "sha256": "776c2d9023a276da156c904eafa92b51d30c252d2daa2876bc58de63564b765b"
+  },
+  "history-fda-1.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A%2886219+OR+86749+OR+86765+OR+86969+OR+87029+OR+87115+OR+87298+OR+87339+OR+87363+OR+87452+OR+87512+OR+87875%29&limit=1000",
+    "sha256": "78c78a5b2f8bc00e83f832a3d35498ade6776d7408f6152e1c0398f7e045bb24"
+  },
+  "history-fda-2.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A%2888154+OR+88326+OR+88402+OR+88442+OR+88489+OR+88591+OR+88650+OR+88862+OR+89172+OR+89447+OR+89450+OR+89624%29&limit=1000",
+    "sha256": "b570e3f63f2c0aa13a0598fe7c84ba8e2292d6b7086b04fe9f0452a05dc1e5a3"
+  },
+  "history-fda-3.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A%2889646+OR+89808+OR+89876+OR+89909+OR+90112+OR+90114+OR+90204+OR+90566+OR+90594+OR+90618+OR+90634+OR+90677%29&limit=1000",
+    "sha256": "19737afc5ae8f18c1f10eddb36a581caa932372ac6fdf4fb78a80cba47eddd8b"
+  },
+  "history-fda-4.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A%2890982+OR+91019+OR+91332+OR+91443+OR+91466+OR+91788+OR+91872+OR+91972+OR+92636+OR+92845+OR+92887+OR+93044%29&limit=1000",
+    "sha256": "c9e3ff83b9430493bc7fa4fa99c6c61a6062876593a294e8847b4db332e8e516"
+  },
+  "history-fda-5.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A%2893154+OR+93201+OR+93223+OR+93359+OR+93391+OR+93429+OR+93693+OR+93960+OR+94348+OR+94535+OR+94685+OR+94686%29&limit=1000",
+    "sha256": "51963e138a6c1bb7812a5d32d89495071a5c488fb53b6a2fc4fb376702105daf"
+  },
+  "history-fda-6.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A%2894707+OR+94913+OR+95082+OR+95420+OR+95455+OR+95596+OR+95718+OR+95830+OR+96115+OR+96209+OR+96291+OR+96306%29&limit=1000",
+    "sha256": "40ecb4eac6c9992fda8ed20a03d8fcc4cde8a49bb6b1b529c97748b3bd52dbf3"
+  },
+  "history-fda-7.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A%2896325+OR+96699+OR+97110+OR+97329+OR+97431+OR+97540+OR+97549+OR+97557+OR+97653+OR+97839+OR+97866+OR+98113%29&limit=1000",
+    "sha256": "c6a4aac7e0030fb13a7c5da6526dc63a6eb16ba6b4f03d5398efc46ee6b5d657"
+  },
+  "history-fda-8.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A%2898141+OR+98181+OR+98233+OR+98239+OR+98247+OR+98344+OR+98388+OR+98452+OR+98503+OR+98523+OR+98575+OR+98883%29&limit=1000",
+    "sha256": "b84c0ef96ff903c2de7685f67af7880e794b94f98808644b9a12884bd3953b49"
+  },
+  "history-fda-9.json": {
+    "source_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A%2899262+OR+99312+OR+99437+OR+99523+OR+99530+OR+99795%29&limit=1000",
+    "sha256": "43054977f17456b29d2d16ba1ff80090e4dcddedc652beea6b6534a13376a32d"
+  },
+  "mhra-capture-0.html": {
+    "source_url": "https://www.gov.uk/drug-device-alerts?alert_type%5B%5D=medicines-recall-notification&alert_type%5B%5D=national-patient-safety",
+    "sha256": "b0785ad9c75ab0af7540b271ddaee52dc9a565658b37ad693f83494cec6464fb"
+  },
+  "mhra-capture-1.html": {
+    "source_url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53",
+    "sha256": "f8f5bd7c621844e47c31c43280603cc2e5fd46b5a6aafe181a796532e4951a3c"
+  },
+  "mhra-capture-2.html": {
+    "source_url": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-mercury-pharmaceuticals-limited-bexarotene-75-mg-soft-capsules-el-26-a-slash-51",
+    "sha256": "0b62d2c66406768c4907542c878ec5f5d07299ec621f2b0985df336696c4bea6"
+  },
+  "mhra-capture-3.html": {
+    "source_url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-takeda-uk-limited-prostap-pd-dcs-1-dot-88-mg-powder-and-solvent-for-prolonged-release-suspension-for-injection-in-pre-filled-syringe-el-26-a-slash-52",
+    "sha256": "64ae5363a402917ce131585cb7635b6e255329e520527eae63e08491bb740f6e"
+  },
+  "mhra-capture-4.html": {
+    "source_url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-atnahs-pharma-uk-limited-toradol-30-mg-slash-ml-solution-for-injection-el-26-a-slash-50",
+    "sha256": "d0fdb56a17c21d6fdec196ebef597e3f2d2cfa545d36cf852d65d7397847fbaf"
+  },
+  "mhra-capture-5.html": {
+    "source_url": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-quadrant-pharmaceuticals-limited-parallel-import-brintellix-5-mg-film-coated-tablets-el-26-a-slash-49",
+    "sha256": "d8269f664162e19e0d827bce2baa14b9f75d28eb4165e0a8efea1ea4f13ec940"
+  },
+  "mhra-capture-6.html": {
+    "source_url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-star-pharmaceuticals-ltd-enalapril-maleate-slash-hydrochlorothiazide-20-mg-slash-12-dot-5-mg-tablets-el-26-a-slash-48",
+    "sha256": "be37045b39ba807673ddd0700c664a61e68e4cc010ca4c573e79ac70164fc818"
+  },
+  "mhra-capture-7.html": {
+    "source_url": "https://www.gov.uk/drug-device-alerts?alert_type%5B%5D=medicines-recall-notification&alert_type%5B%5D=national-patient-safety&page=2",
+    "sha256": "dbe7e98cd2c9b4263c26aefc632e203f818f1988648a8c710d6335473d1488fe"
+  },
+  "mhra-capture-8.html": {
+    "source_url": "https://www.gov.uk/drug-safety-update?therapeutic_area=cancer",
+    "sha256": "52062c54600e49e0142c45b64473543748871fc6f1d851649b95cacc11157a61"
+  },
+  "mhra-capture-9.html": {
+    "source_url": "https://www.gov.uk/drug-safety-update?page=2&therapeutic_area=cancer",
+    "sha256": "d49bd55a90e4fd1adf0f9e784f3a86c87166b18fa4e6988556a71689b4af839b"
+  },
+  "mhra-capture-index.json": {
+    "source_url": "Derived URL to filename map of the GOV.UK window captures",
+    "sha256": "b86995f11e5d33231044eed955bde2d4ed4a80f956b42d0dee5c34a405a2de04"
+  },
+  "mhra-mercaptopurine.html": {
+    "source_url": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-mercaptopurine-50mg-tablets-aspen-pharma-trading-limited-el-25-a-slash-23",
+    "sha256": "08e6b76675c0e5df9e7a4366d12c823416a426efea9e2628fdfc3edaf87801df"
+  },
+  "public-1.json": {
+    "source_url": "https://oncosmart-app.vercel.app/api/alerts?page_size=50&page=1",
+    "sha256": "896394dc1a9f43284ec14e1eea5d3258d4af93e2af614f5c0b5c6e1f69635e3b"
+  },
+  "public-2.json": {
+    "source_url": "https://oncosmart-app.vercel.app/api/alerts?page_size=50&page=2",
+    "sha256": "ae580861ef344db057e6d995f37b5cc8a5cffd0ad786513632020e6658c2be72"
+  },
+  "public-3.json": {
+    "source_url": "https://oncosmart-app.vercel.app/api/alerts?page_size=50&page=3",
+    "sha256": "88d45d4fa2676194fb9e5a432af0c2668d2abedee0c504a9741ce671063d3e3b"
+  },
+  "public-4.json": {
+    "source_url": "https://oncosmart-app.vercel.app/api/alerts?page_size=50&page=4",
+    "sha256": "de47782bec921c60cb776b9249f32f639f51855a53ee06bb64f1d8c317902409"
+  },
+  "public-snapshot.json": {
+    "source_url": "Derived by concatenating items from public-1.json through public-4.json",
+    "sha256": "8d4a02d28e977dd546205eabd6f1df72c27f158d7acefaebe599f91aae70752d"
+  }
+}
