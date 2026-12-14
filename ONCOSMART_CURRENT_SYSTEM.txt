@@ -1,0 +1,219 @@
+EVERYDOSEMATTERS / ONCOSMART
+Current system facts for cross-market registration brainstorming
+Inspected: 2026-12-14
+
+FILE PATHS
+
+Paths are relative to the workspace root when prefixed with frontend/ or
+oncology-medecine-report-dashboard/. Other backend paths (such as apps/api/ and
+src/) are relative to oncology-medecine-report-dashboard/. README.md and
+Makefile without a prefix refer to the workspace root.
+
+PURPOSE AND EVIDENCE BOUNDARY
+
+This note describes the code and configuration in this workspace, not a
+production deployment. The root workspace and the nested backend repository had
+uncommitted changes when inspected. The descriptions below reflect the files
+currently present in the working trees; they are not a claim about a deployed
+revision. No production database, production settings, live collection run,
+registry contents, or current market-registration counts were checked.
+
+The product is EveryDoseMatters (also called OncoSmart in code and workspace
+names). It collects, reviews, publishes, and searches regulator notices about
+medicines, with an oncology focus in the legacy collectors and medicine list.
+The larger problem being explored here is cross-market registration: given a
+notice in one jurisdiction, establish whether the same medicine/presentation
+has a registration in another jurisdiction, and keep registration evidence
+separate from evidence about local distribution, affected lots, and local
+regulatory action.
+
+REPOSITORY AND RUNTIME SHAPE
+
+- The root contains the React/Vite frontend in frontend/.
+- The Python/FastAPI backend is in oncology-medecine-report-dashboard/. It is
+  also a separate, nested Git repository.
+- Root Makefile commands run the backend and frontend from those directories:
+  make api, make web, make scraper, make pipeline, make test, and make build.
+- The frontend source defaults to API base URL
+  https://oncosmart-app.vercel.app; VITE_API_URL overrides it. This is a code
+  default, not evidence that the URL is currently deployed or healthy.
+- The API snapshot defaults to
+  oncology-medecine-report-dashboard/apps/api/data/v2.db. The legacy scraper
+  database is oncology-medecine-report-dashboard/src/data/recalls.db. Both
+  files exist locally. The V1 contract says V2 reads/imports a copy of the
+  legacy SQLite data; the API snapshot is not the legacy scraper's live write
+  target.
+- MongoDB is used for accounts and, when configured, live publication/review,
+  source-run status, registration records, registration matches, partner
+  agreements, and private product concerns. The code names the related
+  collections in apps/api/services/product.py and configuration in
+  apps/api/core/settings.py. A configured MongoDB URI is required for these
+  workflows; whether a particular environment has one configured was not
+  checked.
+
+NOTICE COLLECTION AND PUBLICATION
+
+The checked-in registry at src/pipeline/sources.json enables seven source
+entries: U.S. FDA, Health Canada, Ghana FDA, Nigeria NAFDAC, UK MHRA, EMA, and
+WHO. It also contains disabled example API, browser, and Scrapy entries. This
+is a configured source list, not proof that every source currently succeeds.
+
+The GitHub Actions workflow at .github/workflows/weekly_scrape.yaml is scheduled
+daily at 06:20 UTC. It sets PIPELINE_REVIEW_STORE=mongo and uses
+src/pipeline/sources.json. A manual run can specify a start date; otherwise the
+workflow computes a 30-day lookback. The workflow requires MongoDB repository
+secrets/variables. Local pipeline runs default to the SQLite review store
+unless configured otherwise.
+
+The ingest flow runs each enabled collector, turns results into DraftAlert
+records, checks required product name, reason, and publication-date format
+according to pipeline settings, and routes them to the selected review store.
+It deduplicates repeated record IDs within a run. With the Mongo review store,
+drafts are staged for review and per-source run results are recorded; a failed
+source is logged and the flow continues to other sources. The scheduled
+workflow does not automatically publish its collected drafts.
+
+The legacy scraper command runs the four source collectors (U.S. FDA, Health
+Canada, Ghana FDA, and NAFDAC), writes/updates src/data/recalls.db, and exports
+a CSV. The backend README describes oncology-name checks against an NCI-derived
+catalogue and associated brand aliases for the legacy collection/search
+workflow. This catalogue is not a registry of national product authorisations.
+
+The API reads the historical V2 SQLite snapshot for public notices. When
+V2_LIVE_PUBLICATION is enabled, approved MongoDB review records and withdrawals
+are overlaid on a temporary query view; the historical SQLite file is not
+rewritten by that overlay. Approval, correction, and withdrawal are separate
+review actions. Public search supports text, country, regulator, and date
+filters. The country value is source data preserved on the notice. The V1
+contract explicitly warns that source_country is not proof of where the
+product, incident, manufacturer, or patient was located; source_org identifies
+the reporting organization.
+
+The frontend includes public notice search, product/pack detail display,
+source coverage, local regulator links, and a product-concern form. Workspace
+pages include a dashboard, research assistant, notice review, collection
+tools, oncology drug list, settings, and a private product-concern inbox.
+Authentication and administrator permissions are enforced by the API for
+workspace operations. AI responses can use configured Gemini/OpenRouter
+providers and snapshot-derived evidence; they do not supply a registry-backed
+identity match.
+
+CROSS-MARKET REGISTRATION: WHAT EXISTS
+
+Public display:
+
+- Each public notice can request GET /api/alerts/{record_id}/registrations.
+- The frontend displays confirmed registration records on file. It shows
+  country, brand, licence holder, manufacturer, optional strength and dosage
+  form, registry check date, match confirmation date, registration number, and
+  registry URL.
+- If no rows are returned, the UI says that no verified registration links are
+  on file and that status in other markets is unknown here.
+- The UI explicitly says that local regulatory actions, distribution, and
+  affected lots require separate evidence.
+- The separate market-resources tool lists configured regulator/registry links
+  for Canada, Ghana, Nigeria, Rwanda, the United Kingdom, and the United
+  States, plus a WHO directory. These are links for a person to consult, not
+  ingested registry records or verified registrations.
+
+Administrator API and records:
+
+- PUT /api/admin/product/registrations creates or updates a registration
+  record. Its fields are country, registration number, brand, licence holder,
+  manufacturer, registry URL, checked-on date, active flag, optional strength
+  and dosage form, and optional partner-agreement ID. Its key is based on
+  normalized country and registration number.
+- PUT /api/admin/product/alerts/{record_id}/registrations confirms a link
+  between a published notice and one stored registration. It requires the
+  registration ID, identity values, evidence URL, review notes, and
+  evidence_confirmed=true. Brand, licence holder, and manufacturer must be
+  non-empty; the submitted identity fields must equal the stored registration
+  fields after normalization. The registration must be active.
+- The service checks that the notice has a source_country and that its
+  normalized value differs from the registration country. This is a guard
+  against linking to the same recorded market; it does not prove that the
+  source_country describes the affected product's actual market.
+- The evidence URL and reviewer notes are recorded, but the service does not
+  fetch or independently validate the evidence URL or registry page. A person
+  supplies and confirms the identity link.
+- A confirmed match is stored against the notice ID and registration ID with
+  reviewer, timestamp, evidence URL, notes, and versions/fingerprints of the
+  notice and registration. Public reads only return matches that remain
+  active and whose notice/registration versions still agree. Public output
+  omits the private evidence URL, reviewer notes, and reviewer identity.
+- A registration's active flag is a stored field. checked_on cannot be in the
+  future, but the code does not automatically recheck registry status or
+  enforce a freshness period.
+- An optional partner agreement can restrict public display: if a registration
+  references an agreement, it must be active, within its dates, and permit
+  public matches. Registrations without an agreement are allowed.
+- The backend has administrator endpoints to list registrations/matches,
+  confirm a match, deactivate a match, and manage partner agreements. In the
+  current frontend source, the public match display is wired, but there is no
+  registration-entry or match-confirmation UI. The Product reports workspace
+  is the private concern inbox, not registration management.
+
+WHAT THE CURRENT SYSTEM DOES NOT ESTABLISH
+
+The cross-market feature is a manually curated notice-to-registration link. It
+stores and displays a submitted registry reference and reviewed identity
+fields. The active source registry configures notice collectors; it does not
+configure national registration-register ingestion. The code inspected here
+does not automatically search registries, build cross-market candidates,
+reconcile product identities, or periodically revalidate stored registrations.
+
+The registration record has no dedicated fields for active ingredient,
+authorization status history, authorization start/end dates, pack identifier,
+pack size, route of administration, distribution/availability, shipment, or
+batch/lot coverage. Strength and dosage form are present as optional identity
+fields. The match is between a notice and a registration record; it does not
+record that a specific notice lot was marketed, distributed, or affected in
+the registration market. A registration in a market is not itself evidence
+that a product was sold there or that an affected lot reached there.
+
+Keep these evidence questions distinct:
+
+1. What does the issuing regulator's notice say about the product, presentation,
+   event, dates, and affected batches/lots?
+2. What product and authorization does the other market's official register
+   identify, and when/how was that register entry checked?
+3. What evidence connects the notice product/presentation to that exact
+   registration, including differences in brand, holder, manufacturer,
+   ingredient, strength, form, route, or pack?
+4. What evidence shows whether the relevant product or lot was distributed in
+   the other market?
+5. Did that market's regulator issue an action, and what scope and dates does
+   its own notice state?
+
+An empty result means no confirmed link is on file in this feature; it does not
+mean that no registration exists. A manual identity link does not establish
+distribution, lot presence, or local regulatory action. Do not infer one of
+these answers from another.
+
+PRIMARY CODE AND DOCUMENT REFERENCES
+
+- README.md and Makefile: workspace commands and data overview.
+- oncology-medecine-report-dashboard/README.md: backend, scraper, and pipeline
+  usage.
+- oncology-medecine-report-dashboard/docs/V1_CONTRACT.md: legacy-to-V2 data
+  boundary and source_country limitation.
+- oncology-medecine-report-dashboard/src/pipeline/sources.json and
+  oncology-medecine-report-dashboard/.github/workflows/weekly_scrape.yaml:
+  enabled sources and scheduled collection.
+- oncology-medecine-report-dashboard/src/pipeline/flows/ingest.py,
+  oncology-medecine-report-dashboard/src/pipeline/validate/checks.py, and
+  oncology-medecine-report-dashboard/apps/api/services/publication.py:
+  collection, validation, review staging, and publication overlay.
+- oncology-medecine-report-dashboard/apps/api/routers/product.py,
+  oncology-medecine-report-dashboard/apps/api/schemas/product.py, and
+  oncology-medecine-report-dashboard/apps/api/services/product.py:
+  registration, match, market-resource, partner, and concern API/storage rules.
+- oncology-medecine-report-dashboard/tests/test_product_workflows.py:
+  integration tests for matching, publication, partner gating, and concerns;
+  Mongo-dependent tests require a disposable localhost MongoDB URI.
+- frontend/src/product/MarketAndCoverage.jsx,
+  frontend/src/search/AlertCard.jsx, and
+  frontend/src/services/productService.js: public registration display,
+  notice-card link, and frontend API calls.
+- frontend/src/product/ProductWorkspace.jsx and frontend/src/config/routes.js:
+  private concern inbox and current frontend routes.

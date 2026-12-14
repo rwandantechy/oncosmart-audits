@@ -1,0 +1,12 @@
+{
+  "folders": [
+    {
+      "name": "Backend",
+      "path": "outputs/regulator-expansion/backend"
+    },
+    {
+      "name": "Frontend",
+      "path": "outputs/public-ui-fixes/frontend"
+    }
+  ]
+}
